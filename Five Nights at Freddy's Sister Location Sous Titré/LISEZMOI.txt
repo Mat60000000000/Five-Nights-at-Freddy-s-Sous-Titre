@@ -1,0 +1,19 @@
+SOUS-TITRES - Five Nights at Freddy's: Sister Location
+Traduit par Mat60 (francais) - sous-titres en 6 langues
+
+Ce dossier ne contient aucun fichier du jeu : il faut avoir le jeu (version Steam 1.121).
+
+INSTALLATION
+Glisse le .exe du jeu sur installer_soustitres_FR.bat et attends "Termine".
+(Steam : clic droit sur le jeu > Gerer > Parcourir les fichiers locaux pour trouver le .exe.)
+Ensuite, lance le jeu normalement.
+
+DANS LE JEU
+- Bouton MODE en haut a droite de l'ecran titre : sous-titres OUI / NON et drapeaux pour choisir la langue.
+- F7 : changer de langue (Francais, English, Espanol, Italiano, Deutsch, Russkiy).
+- F9 : sous-titres OUI / NON.
+- F8 : vitesse de lecture (normale, confortable, lente).
+- La souris reste dans le jeu ; touche Windows ou Alt+Tab pour la liberer.
+
+DESINSTALLATION
+Glisse le .exe du jeu sur desinstaller_soustitres_FR.bat (ou, dans Steam, "Verifier l'integrite des fichiers").
