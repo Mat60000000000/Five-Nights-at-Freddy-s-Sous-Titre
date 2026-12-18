@@ -1,6 +1,6 @@
 # Sous-titres pour Five Nights at Freddy's
 
-Traduit par **Mat60**. Mod non officiel pour les jeux FNAF sur PC (version Steam) :
+Traduit par **Mat60**. Mod non officiel pour les jeux FNAF sur PC :
 sous-titres pour les appels, cassettes et dialogues, en **6 langues** : français, anglais, espagnol, italien, allemand et russe.
 
 **Aucun fichier des jeux n'est inclus.** Il faut posséder le jeu ; l'installateur modifie votre propre `.exe`
@@ -8,7 +8,7 @@ sous-titres pour les appels, cassettes et dialogues, en **6 langues** : françai
 
 | Jeu | Dossier | Version du jeu |
 |---|---|---|
-| Five Nights at Freddy's | `Five Nights at Freddy's Sous Titré/` | Steam actuelle |
+| Five Nights at Freddy's | `Five Nights at Freddy's Sous Titré/` | |
 | Five Nights at Freddy's 2 | `Five Nights at Freddy's 2 Sous Titré/` | 1.033 |
 | Five Nights at Freddy's 3 | `Five Nights at Freddy's 3 Sous Titré/` | 1.032 |
 | Five Nights at Freddy's: Sister Location | `Five Nights at Freddy's Sister Location Sous Titré/` | 1.121 |
