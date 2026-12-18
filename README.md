@@ -6,7 +6,7 @@ sous-titres pour les appels, cassettes et dialogues, en **6 langues** : françai
 **Aucun fichier des jeux n'est inclus.** Il faut posséder le jeu ; l'installateur modifie votre propre `.exe`
 (une copie de l'original est gardée à côté).
 
-| Jeu | Dossier | Version du jeu (Steam) |
+| Jeu | Dossier | Version du jeu |
 |---|---|---|
 | Five Nights at Freddy's | `Five Nights at Freddy's Sous Titré/` | Steam actuelle |
 | Five Nights at Freddy's 2 | `Five Nights at Freddy's 2 Sous Titré/` | 1.033 |
